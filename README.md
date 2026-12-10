@@ -1,2 +1,1 @@
-# www.ivanz.es > no funciona todavía...
-Mi web con dominio propio 😎
+Mi web con Google Tag Manager y Google Analytics 😎
