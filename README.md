@@ -1,2 +1,2 @@
-# www.ivanz.es
+# www.ivanz.es > no funciona todavía...
 Mi web con dominio propio 😎
